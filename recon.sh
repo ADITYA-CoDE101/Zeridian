@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-export PATH="/home/dell/go/bin:$PATH"
+export PATH="$HOME/.local/bin:$HOME/go/bin:$PATH"
 # ============================================================================
-#  RECON MASTER — Bug Bounty Recon Framework
-#  Usage: ./recon.sh <domain> [-o outdir] [-t threads] [-m mode]
+#  ZERIDIAN — Authorized Reconnaissance Framework
+#  Usage: ./zrdn <domain> [-o outdir] [-t threads] [-m mode]
 #  Modes: quick | full | passive | active  (default: full)
 # ============================================================================
 set -uo pipefail
@@ -21,16 +21,20 @@ info() { echo -e "${GREEN}[+]${NC} $*"; }
 warn() { echo -e "${YELLOW}[!]${NC} $*"; }
 err()  { echo -e "${RED}[-]${NC} $*"; }
 banner(){
-echo -e "${RED}${BOLD}"
+echo -e "${CYAN}${BOLD}"
 cat << 'EOF'
-  ╔══════════════════════════════════════════════════════════╗
-  ║   ██████╗ ███████╗███████╗███████╗                       ║
-  ║   ██╔══██╗██╔════╝██╔════╝██╔════╝                       ║
-  ║   ██████╔╝█████╗  █████╗  ███████╗                       ║
-  ║   ██╔══██╗██╔══╝  ██╔══╝  ╚════██║                       ║
-  ║   ██║  ██║███████╗███████╗███████║                       ║
-  ║   ╚═╝  ╚═╝╚══════╝╚══════╝╚══════╝  MASTER v1.0         ║
-  ╚══════════════════════════════════════════════════════════╝
+  ╔══════════════════════════════════════════════════════════════════════════╗
+  ║                                                                          ║
+  ║     ███████╗ ███████╗ ██████╗  ██╗ ██████╗  ██╗  █████╗  ███╗   ██╗      ║
+  ║     ╚══███╔╝ ██╔════╝ ██╔══██╗ ██║ ██╔══██╗ ██║ ██╔══██╗ ████╗  ██║      ║
+  ║       ███╔╝  █████╗   ██████╔╝ ██║ ██║  ██║ ██║ ███████║ ██╔██╗ ██║      ║
+  ║      ███╔╝   ██╔══╝   ██╔══██╗ ██║ ██║  ██║ ██║ ██╔══██║ ██║╚██╗██║      ║
+  ║     ███████╗ ███████╗ ██║  ██║ ██║ ██████╔╝ ██║ ██║  ██║ ██║ ╚████║      ║
+  ║     ╚══════╝ ╚══════╝ ╚═╝  ╚═╝ ╚═╝ ╚═════╝  ╚═╝ ╚═╝  ╚═╝ ╚═╝  ╚═══╝      ║
+  ║                                                                          ║
+  ║                   AUTHORIZED RECONNAISSANCE FRAMEWORK                    ║
+  ║             by ADITYA-CoDE101  ·  github.com/ADITYA-CoDE101              ║
+  ╚══════════════════════════════════════════════════════════════════════════╝
 EOF
 echo -e "${NC}"
 }
@@ -73,7 +77,7 @@ while [[ $# -gt 0 ]]; do
     --inscope)   INSCOPE="$2"; shift 2;;
     --outscope)  OUTSCOPE="$2"; shift 2;;
     -h|--help)
-      echo "Usage: $0 <domain> [-o outdir] [-t threads] [-m quick|full|passive|active]"
+      echo "Usage: zrdn <domain> [-o outdir] [-t threads] [-m quick|full|passive|active]"
       echo "          [--resume [dir]] [--fresh]"
       echo "          [--inscope file] [--outscope file]"
       echo ""
@@ -4340,7 +4344,7 @@ phase_screenshots() {
 # ============================================================================
 generate_report() {
   echo -e "\n${BOLD}${MAGENTA}═══════════════════════════════════════════════════════════${NC}"
-  echo -e "${BOLD}${MAGENTA}                    RECON REPORT SUMMARY                     ${NC}"
+  echo -e "${BOLD}${MAGENTA}                  ZERIDIAN REPORT SUMMARY                    ${NC}"
   echo -e "${BOLD}${MAGENTA}═══════════════════════════════════════════════════════════${NC}"
   echo ""
 
@@ -4359,7 +4363,7 @@ generate_report() {
   fi
 
   cat > "$REPORT" << EOF
-# Recon Report — $TARGET
+# Zeridian Recon Report — $TARGET
 **Date:** $(date '+%Y-%m-%d %H:%M:%S')
 **Mode:** $MODE
 **Run by:** $ctx$( [[ "${EUID:-0}" -eq 0 ]] && echo " — no phase here needs root; rerun as a normal user" )
@@ -4631,7 +4635,7 @@ EOF
   log "Directory structure:"
   find "$OUTDIR" -type f | head -40 | while read -r f; do echo "  $f"; done
   echo ""
-  echo -e "${BOLD}${GREEN}Recon complete for $TARGET${NC}"
+  echo -e "${BOLD}${GREEN}Zeridian run complete for $TARGET${NC}"
 }
 
 # ============================================================================
