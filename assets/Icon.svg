@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="100%" height="100%">
+  <defs>
+    <!-- Gold Metallic Gradients -->
+    <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7e2a8" />
+      <stop offset="30%" stop-color="#d4af37" />
+      <stop offset="70%" stop-color="#aa8220" />
+      <stop offset="100%" stop-color="#e8ce82" />
+    </linearGradient>
+
+    <linearGradient id="gold-border" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f9e6b3" />
+      <stop offset="50%" stop-color="#c5a059" />
+      <stop offset="100%" stop-color="#7d6122" />
+    </linearGradient>
+
+    <!-- Dark Matte Background Gradient -->
+    <radialGradient id="bg-grad" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#282b2e" />
+      <stop offset="100%" stop-color="#111315" />
+    </radialGradient>
+
+    <!-- Subtle Drop Shadow for Depth -->
+    <filter id="drop-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.7" />
+    </filter>
+  </defs>
+
+  <!-- Rounded Square Icon Base -->
+  <rect x="115" y="115" width="770" height="770" rx="165" ry="165" fill="url(#bg-grad)" stroke="url(#gold-border)" stroke-width="10" filter="url(#drop-shadow)" />
+  <!-- Inner Subtle Bevel -->
+  <rect x="126" y="126" width="748" height="748" rx="154" ry="154" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2" />
+
+  <!-- Main Emblem Group -->
+  <g transform="translate(500, 500)" fill="none" stroke="url(#gold-grad)" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- Outer Concentric Rings -->
+    <circle r="215" stroke-width="5" />
+    <circle r="228" stroke-width="1.5" stroke-opacity="0.7" />
+    <circle r="245" stroke-width="1.5" stroke-opacity="0.8" />
+    <circle r="185" stroke-width="2" stroke-dasharray="4 8" />
+    <circle r="165" stroke-width="3" stroke-dasharray="45 15 15 15" />
+    <circle r="135" stroke-width="10" stroke-dasharray="60 35 20 35" stroke-opacity="0.85" />
+    <circle r="105" stroke-width="2" stroke-dasharray="2 6" />
+
+    <!-- Radiating Ticks & Rays -->
+    <g id="rays">
+      <!-- Cardinal Long Spikes -->
+      <path d="M 0,-325 L 9,-220 L 0,-210 L -9,-220 Z" fill="url(#gold-grad)" stroke="none" />
+      <path d="M 0,325 L 9,220 L 0,210 L -9,220 Z" fill="url(#gold-grad)" stroke="none" />
+      <path d="M -325,0 L -220,9 L -210,0 L -220,-9 Z" fill="url(#gold-grad)" stroke="none" />
+      <path d="M 325,0 L 220,9 L 210,0 L 220,-9 Z" fill="url(#gold-grad)" stroke="none" />
+
+      <!-- Inner Cardinal Needles -->
+      <path d="M 0,-205 L 11,-115 L 0,-95 L -11,-115 Z" fill="url(#gold-grad)" stroke="none" />
+      <path d="M 0,205 L 11,115 L 0,95 L -11,115 Z" fill="url(#gold-grad)" stroke="none" />
+      <path d="M -205,0 L -115,11 L -95,0 L -115,-11 Z" fill="url(#gold-grad)" stroke="none" />
+      <path d="M 205,0 L 115,11 L 95,0 L 115,-11 Z" fill="url(#gold-grad)" stroke="none" />
+
+      <!-- Diagonal Rays -->
+      <g stroke-width="2">
+        <line x1="0" y1="-215" x2="0" y2="-290" transform="rotate(30)" />
+        <line x1="0" y1="-215" x2="0" y2="-290" transform="rotate(60)" />
+        <line x1="0" y1="-215" x2="0" y2="-290" transform="rotate(120)" />
+        <line x1="0" y1="-215" x2="0" y2="-290" transform="rotate(150)" />
+        <line x1="0" y1="-215" x2="0" y2="-290" transform="rotate(210)" />
+        <line x1="0" y1="-215" x2="0" y2="-290" transform="rotate(240)" />
+        <line x1="0" y1="-215" x2="0" y2="-290" transform="rotate(300)" />
+        <line x1="0" y1="-215" x2="0" y2="-290" transform="rotate(330)" />
+      </g>
+
+      <!-- Fine Sub-Ticks -->
+      <g stroke-width="1.5">
+        <line x1="0" y1="-215" x2="0" y2="-255" transform="rotate(15)" />
+        <line x1="0" y1="-215" x2="0" y2="-255" transform="rotate(45)" />
+        <line x1="0" y1="-215" x2="0" y2="-255" transform="rotate(75)" />
+        <line x1="0" y1="-215" x2="0" y2="-255" transform="rotate(105)" />
+        <line x1="0" y1="-215" x2="0" y2="-255" transform="rotate(135)" />
+        <line x1="0" y1="-215" x2="0" y2="-255" transform="rotate(165)" />
+        <line x1="0" y1="-215" x2="0" y2="-255" transform="rotate(195)" />
+        <line x1="0" y1="-215" x2="0" y2="-255" transform="rotate(225)" />
+        <line x1="0" y1="-215" x2="0" y2="-255" transform="rotate(255)" />
+        <line x1="0" y1="-215" x2="0" y2="-255" transform="rotate(285)" />
+        <line x1="0" y1="-215" x2="0" y2="-255" transform="rotate(315)" />
+        <line x1="0" y1="-215" x2="0" y2="-255" transform="rotate(345)" />
+      </g>
+    </g>
+
+    <!-- Decorative Outer Dots -->
+    <g fill="url(#gold-grad)" stroke="none">
+      <circle cx="0" cy="-265" r="5" transform="rotate(20)" />
+      <circle cx="0" cy="-265" r="3.5" transform="rotate(40)" />
+      <circle cx="0" cy="-265" r="5" transform="rotate(70)" />
+      <circle cx="0" cy="-265" r="3.5" transform="rotate(110)" />
+      <circle cx="0" cy="-265" r="5" transform="rotate(140)" />
+      <circle cx="0" cy="-265" r="3.5" transform="rotate(160)" />
+      <circle cx="0" cy="-265" r="5" transform="rotate(200)" />
+      <circle cx="0" cy="-265" r="3.5" transform="rotate(220)" />
+      <circle cx="0" cy="-265" r="5" transform="rotate(250)" />
+      <circle cx="0" cy="-265" r="3.5" transform="rotate(290)" />
+      <circle cx="0" cy="-265" r="5" transform="rotate(320)" />
+      <circle cx="0" cy="-265" r="3.5" transform="rotate(340)" />
+    </g>
+
+    <!-- Diagonal Cross Slash Behind/Through Z -->
+    <path d="M -140,140 L 140,-140 L 118,-108 L -118,108 Z" fill="url(#gold-grad)" stroke="#111315" stroke-width="4" />
+
+    <!-- Central Letter "Z" -->
+    <path d="M -68,-64 L 68,-64 L 68,-44 L -26,44 L 68,44 L 68,64 L -68,64 L -68,44 L 26,-44 L -68,-44 Z" fill="url(#gold-grad)" stroke="#111315" stroke-width="6" />
+
+    <!-- Inner Accent Details (Sparkles & Top-Right Dot) -->
+    <g fill="url(#gold-grad)" stroke="none">
+      <circle cx="88" cy="-120" r="8" />
+      <path d="M -112,26 L -110,33 L -103,35 L -110,37 L -112,44 L -114,37 L -121,35 L -114,33 Z" />
+      <path d="M 102,42 L 104,48 L 110,50 L 104,52 L 102,58 L 100,52 L 94,50 L 100,48 Z" />
+    </g>
+
+    <!-- Top-Left Crosshair / Target -->
+    <g transform="translate(-105, -118)">
+      <!-- Dark Outer Halo for Clear Separation -->
+      <circle r="50" fill="#181a1c" stroke="none" />
+      <!-- Target Rings (explicit gold stroke so they always render cleanly) -->
+      <circle r="44" fill="#181a1c" stroke="#e8ce82" stroke-width="5" />
+      <circle r="28" fill="none" stroke="#d4af37" stroke-width="3.5" />
+      <circle r="9" fill="#e8ce82" stroke="none" />
+      <!-- 4 Crosshair Lines on 4 Sides -->
+      <line x1="-58" y1="0" x2="-16" y2="0" stroke="#e8ce82" stroke-width="4" />
+      <line x1="16" y1="0" x2="58" y2="0" stroke="#e8ce82" stroke-width="4" />
+      <line x1="0" y1="-58" x2="0" y2="-16" stroke="#e8ce82" stroke-width="4" />
+      <line x1="0" y1="16" x2="0" y2="58" stroke="#e8ce82" stroke-width="4" />
+    </g>
+
+    <!-- Bottom-Right Shield with Checkmark -->
+    <g transform="translate(86, 130)">
+      <!-- Shield Body -->
+      <path d="M 0,-46 L 46,-30 L 42,16 C 39,42 18,62 0,72 C -18,62 -39,42 -42,16 L -46,-30 Z" fill="#181a1c" stroke="url(#gold-grad)" stroke-width="5" />
+      <path d="M 0,-34 L 34,-22 L 31,14 C 29,34 13,49 0,58 C -13,49 -29,34 -31,14 L -34,-22 Z" fill="url(#gold-grad)" stroke="none" />
+      <!-- Checkmark -->
+      <path d="M -17,8 L -4,21 L 20,-7" fill="none" stroke="#181a1c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+    <!-- Bottom Accent Sparkles -->
+    <g fill="url(#gold-grad)" stroke="none">
+      <path d="M 65,265 L 69,282 L 86,286 L 69,290 L 65,307 L 61,290 L 44,286 L 61,282 Z" />
+      <path d="M 28,278 L 30,285 L 37,287 L 30,289 L 28,296 L 26,289 L 19,287 L 26,285 Z" />
+    </g>
+
+  </g>
+</svg>
