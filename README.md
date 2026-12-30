@@ -224,5 +224,7 @@ Built and maintained by **ADITYA-CoDE101** — <https://github.com/ADITYA-CoDE10
 
 ## License
 
-No license is currently included. Check with the project owner before
-redistributing or reusing this project.
+Zeridian is distributed under the [Zeridian Free Use and Non-Commercial
+License](LICENSE). Free personal, educational, research, and authorized
+security-testing use is permitted. Commercial use or sale is prohibited
+without separate written permission.
