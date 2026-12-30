@@ -54,9 +54,9 @@ bash, curl, dig, ffuf, git, Go, gobuster, jq, dirsearch,
 nmap, amass, subfinder, dnsx, httpx (ProjectDiscovery), nuclei
 ```
 
-For the Go-based tools, use the upstream installation instructions. The tool
-inventory documents known package names and installation caveats:
-[`Reference/Tool Inventory`](../Reference/Tool%20Inventory.md).
+For the Go-based tools, use the upstream installation instructions. See
+[`Tool Inventory`](TOOL_INVENTORY.md) for the list of tools, install examples,
+and capability-probe notes.
 
 ## Modes and authorization
 
@@ -84,4 +84,5 @@ target's scope and rules of engagement; consider supplying `--inscope` and
 - **Tool is unavailable at run time:** check its version/help command and
   confirm it is on `PATH`. Zeridian's startup probes require the expected tool, not
   merely a command with the same name.
-- **Need phase details or output layout:** see [`RECON_DOCS.md`](../RECON_DOCS.md).
+- **Need phase details or output layout:** run `./zrdn --help`, or inspect the
+  files written under the run's `logs/` and `scan/` directories.
