@@ -1,21 +1,117 @@
-MIT License
-
+ZERIDIAN FREE USE AND NON-COMMERCIAL LICENSE
+Version 1.0
 Copyright (c) 2026 ADITYA-CoDE101
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. DEFINITIONS
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+"Software" means the Zeridian source code, scripts, documentation, branding,
+assets, configuration, and any associated files distributed by the Licensor
+under this license.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+"Licensor" means ADITYA-CoDE101, the copyright owner of the Software.
+
+"Personal or Educational Use" means use by an individual or organization for
+private, research, education, training, internal security assessment,
+non-commercial open-source development, or authorized security testing.
+
+"Commercial Use" means any use intended to generate revenue or other
+commercial advantage, including selling, licensing, sublicensing, charging
+fees, bundling the Software into a paid product or service, or using the
+Software to provide paid services.
+
+2. GRANT OF FREE USE
+
+The Licensor grants you a worldwide, non-exclusive, non-transferable,
+revocable license to use, copy, study, modify, and distribute the Software
+without charge, subject to the restrictions below.
+
+3. ATTRIBUTION
+
+You must retain the copyright notice and this license in every copy or
+substantial portion of the Software. Modified copies must clearly state that
+they were modified and must not represent themselves as the original,
+unmodified Software.
+
+4. NON-COMMERCIAL RESTRICTION
+
+Commercial Use is prohibited without a separate written commercial license
+issued by the Licensor.
+
+You may not sell the Software, sell copies or forks of the Software, sell
+access to the Software, or charge a fee specifically for the Software or a
+product whose primary purpose is distribution or operation of the Software.
+Hosting, consulting, or security testing that charges for separate human
+services may be Commercial Use even if the Software itself is not sold.
+Obtain written permission before using the Software commercially.
+
+5. DISTRIBUTION
+
+Redistribution must remain free of charge and must include this complete
+license. You may not impose additional fees, royalties, usage restrictions,
+or proprietary terms on recipients.
+
+You may not bundle the Software with malware, unauthorized remote monitoring,
+credential theft, or other harmful or illegal functionality.
+
+6. AUTHORIZED USE
+
+You may use the Software only for systems you own or for systems where you
+have explicit permission to test. You are solely responsible for compliance
+with applicable law, rules of engagement, contracts, and third-party terms.
+
+The Software must not be used to attack, disrupt, surveil, or access systems
+without authorization.
+
+7. TRADEMARK AND BRANDING
+
+This license does not grant permission to use the Zeridian name, logos,
+screenshots, or branding to imply endorsement or affiliation. You may use the
+names and trademarks reasonably necessary to describe your modifications,
+including in source-code attribution and factual compatibility statements.
+
+8. RESERVATION OF RIGHTS
+
+All rights not expressly granted are reserved by the Licensor. No patent,
+trademark, copyright, trade-secret, or other right is granted except as
+explicitly stated in this license.
+
+The Licensor may update this license for future releases. The license supplied
+with a particular release governs that release unless the parties agree
+otherwise in writing.
+
+9. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS," WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING WITHOUT LIMITATION WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, TITLE, SECURITY, ACCURACY, AVAILABILITY,
+NON-INFRINGEMENT, OR THAT THE SOFTWARE WILL BE ERROR-FREE.
+
+10. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR WILL NOT BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, CONSEQUENTIAL,
+PUNITIVE, OR OTHER DAMAGES, OR FOR LOSS OF PROFITS, DATA, REVENUE, REPUTATION,
+SECURITY, OR PROPERTY, ARISING FROM OR RELATED TO THE SOFTWARE OR ITS USE,
+INCLUDING DAMAGE CAUSED BY UNAUTHORIZED, UNLAWFUL, OR MISCONFIGURED USE.
+
+11. USER RESPONSIBILITY AND INDEMNITY
+
+You are solely responsible for your use of the Software and for any actions
+performed with it. To the maximum extent permitted by law, you agree to
+indemnify and hold harmless the Licensor from third-party claims, damages,
+liabilities, costs, or expenses arising from your use, redistribution,
+modification, or operation of the Software, except to the extent caused by the
+Licensor's gross negligence or willful misconduct.
+
+12. TERMINATION
+
+Your rights automatically terminate if you violate this license. Upon
+termination, you must stop using, distributing, and modifying the Software and
+destroy all copies in your possession or control, except that recipients who
+received the Software from you may continue using it under this license.
+
+13. GOVERNING TERMS
+
+This license is governed by the laws of the jurisdiction where the Licensor
+resides, without regard to conflict-of-law principles, to the maximum extent
+permitted by law.
