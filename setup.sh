@@ -124,6 +124,19 @@ script_dir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)
 ln -sfn "$script_dir/recon.sh" "$HOME/.local/bin/zrdn"
 ln -sfn "$script_dir/recon.sh" "$script_dir/zrdn"
 
+ensure_user_bin_on_path() {
+  local profile line
+  line='export PATH="$HOME/.local/bin:$PATH"'
+
+  for profile in "$HOME/.profile" "$HOME/.bashrc" "$HOME/.zshrc"; do
+    if [[ -e "$profile" ]]; then
+      grep -Fqx "$line" "$profile" 2>/dev/null || printf '\n# Added by Zeridian setup\n%s\n' "$line" >> "$profile"
+    fi
+  done
+}
+
+ensure_user_bin_on_path
+
 install_desktop_launcher() {
   local apps_dir="$HOME/.local/share/applications"
   local icons_dir="$HOME/.local/share/icons/hicolor/scalable/apps"
@@ -191,3 +204,5 @@ else
 fi
 
 printf 'Run: zrdn --help  (or ./recon.sh --help)\n'
+printf 'If zrdn is not found in the current shell, run:\n'
+printf '  export PATH="$HOME/.local/bin:$PATH"\n'

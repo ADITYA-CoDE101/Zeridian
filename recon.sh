@@ -83,7 +83,7 @@ while [[ $# -gt 0 ]]; do
       echo ""
       echo "Modes (what they are allowed to send):"
       echo "  passive  3 phases   benign requests only (enum, archives, fingerprint)"
-      echo "  quick    6 phases   benign requests only (adds probe, ports, SSL, WAF)"
+      echo "  quick    6 phases   benign requests only (adds probe, takeover, SSL, WAF)"
       echo "  active  19 phases   SENDS ATTACK PAYLOADS (nuclei, LFI, 403-bypass)"
       echo "  full    19 phases   active + WAF evasion scoring (gotestwaf/waf-bypass)"
       echo ""

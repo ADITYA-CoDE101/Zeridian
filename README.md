@@ -27,17 +27,19 @@ URL collection, ports, TLS, WAF detection, and optional active testing (nuclei,
 Every run writes to a timestamped output directory, tracks phase completion so
 interrupted runs can resume, and generates a structured `REPORT.md`.
 
-### Highlights
+### Capabilities at a glance
 
-- **19 recon phases**, runnable in four safety modes (`passive`, `quick`,
-  `active`, `full`)
-- **Resume and checkpointing** — finished phases are skipped on `--resume`
-- **Scope enforcement** — `--inscope` fails closed, `--outscope` denies first
-- **Resilient execution** — tool capability probing, per-phase markers, and a
-  network-error ledger so unreachable hosts are never reported as "clean"
-- **Structured output** — per-phase files plus a generated `REPORT.md`
-- **Desktop launcher** — optional application-menu and Desktop icon installed by
-  `setup.sh`
+| Find assets | Map the attack surface | Assess and test |
+|---|---|---|
+| **Subdomain discovery** — enumerate and resolve hosts with passive and active DNS sources | **Live-host probing** — identify reachable HTTP/HTTPS services and collect URLs | **Vulnerability scanning** — run Nuclei templates against discovered services |
+| **Historical URL discovery** — mine archives and crawl for URLs, parameters, JS, and API endpoints | **Port and TLS analysis** — detect open ports and inspect SSL/TLS configuration | **Secret detection** — find sensitive files, exposed credentials, and secrets in JavaScript |
+| **Subdomain takeover checks** — identify domains that may point to unclaimed resources | **Directory and endpoint discovery** — brute-force paths and extract application routes | **Access-control testing** — probe 401/403 responses and attempt authorized bypass checks |
+| **Technology fingerprinting** — identify CMS, frameworks, WAFs, and installed components | **Origin-IP unmasking** — look for infrastructure behind CDN or proxy protection | **Redirect and parameter checks** — test open redirects, CRLF, and LFI candidates |
+| **Cloud asset discovery** — find public or listable S3, Azure, GCS, and other bucket candidates | **Screenshot capture** — collect browser screenshots and a target manifest | **Scope-aware execution** — enforce allow/deny lists and isolate payload-free and active modes |
+
+Zeridian also provides **19 recon phases**, `passive`, `quick`, `active`, and
+`full` safety modes, resume/checkpoint support, per-phase output files,
+network-error tracking, and a generated `REPORT.md`.
 
 ---
 
@@ -52,14 +54,17 @@ interrupted runs can resume, and generates a structured `REPORT.md`.
 
 ## Setup
 
-Clone or download this repository, then run the installer from the project
-folder:
+Clone the repository and enter the project directory:
 
 ```bash
-cd Recon
+git clone https://github.com/ADITYA-CoDE101/Zeridian.git
+cd Zeridian
 chmod +x setup.sh recon.sh
 ./setup.sh
 ```
+
+If you downloaded a ZIP instead, extract it and run the same commands from
+the extracted Zeridian directory.
 
 The installer:
 
@@ -72,6 +77,14 @@ The installer:
 
 You can answer the launcher prompt up front with `./setup.sh --desktop` or
 `./setup.sh --no-desktop`. The installer does not scan a target.
+
+After setup, open a new terminal if `zrdn` is not found. You can also make the
+command available in the current terminal with:
+
+```bash
+export PATH="$HOME/.local/bin:$PATH"
+zrdn --help
+```
 
 See [`Setup and operations`](docs/SETUP.md) for manual setup, troubleshooting,
 and verification.
@@ -115,6 +128,17 @@ zrdn --help
 ./zrdn example.com -m quick
 ./recon.sh example.com -m quick
 ```
+
+Before the first real run, verify that setup completed:
+
+```bash
+zrdn --help
+./recon.sh example.com -m quick
+```
+
+Replace `example.com` only with a domain you own or are explicitly authorized
+to test. The quick mode sends benign requests and does not run active payload
+phases.
 
 ### Modes
 
@@ -177,6 +201,27 @@ automatically (`https://example.com/path` → `example.com`).
 - `--outscope FILE` removes matching targets and wins over the allow-list.
 - Only `passive` and `quick` are payload-free. Choose `active` or `full` only
   when the program's rules of engagement permit active testing.
+
+Scope files accept one entry per line. Domains cover the apex and its
+subdomains, `*.example.com` is accepted, CIDR ranges cover IP addresses, and
+`#` starts a comment:
+
+```text
+# scope.txt
+example.com
+192.0.2.0/24
+*.api.example.com
+```
+
+```bash
+zrdn example.com -m quick --inscope scope.txt
+zrdn example.com -m active --inscope scope.txt --outscope exclude.txt
+```
+
+Exclusion entries always override inclusion entries. `--resume` without a
+directory searches the current directory for the newest previous run of the
+target. Run it from the directory that contains `recon-*` output folders, or
+provide the exact folder with `--resume /path/to/recon-output`.
 
 ---
 
